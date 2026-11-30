@@ -1,0 +1,121 @@
+﻿import heroImage from "./assets/hero.jpg";
+import aboutImage from "./assets/about.jpg";
+import futbolzoneImage from "./assets/project-futbolzone.jpg";
+import poemasImage from "./assets/project-poemas.jpg";
+import fichaImage from "./assets/project-ficha.jpg";
+
+export const profile = {
+  name: "Euliser Andrés Urrego Usuga",
+  shortName: "Euliser Urrego",
+  role: "Aprendiz de desarrollo web",
+  location: "Medellín, Colombia",
+  email: "EAUU34629620@soy.sena.edu.co",
+  github: "https://github.com/Usxg4",
+  githubUser: "Usxg4",
+};
+
+export const navigation = [
+  { label: "Proyectos", href: "#proyectos" },
+  { label: "Sobre mí", href: "#sobre-mi" },
+  { label: "Habilidades", href: "#habilidades" },
+  { label: "Formación", href: "#formacion" },
+  { label: "Contacto", href: "#contacto" },
+];
+
+export const projects = [
+  {
+    id: "futbolzone",
+    title: "FutbolZone",
+    tag: "Proyecto de clase",
+    description:
+      "Página básica creada como proyecto final del programa. Practiqué estructura HTML, estilos CSS y navegación entre secciones.",
+    stack: ["HTML", "CSS", "JavaScript"],
+    role: "Práctica de clase",
+    year: "2026",
+    repo: "https://github.com/Usxg4/proyecto-final-FutbolZone",
+    image: futbolzoneImage,
+    alt: "Estadio de fútbol visto desde la tribuna",
+    featured: true,
+  },
+  {
+    id: "biblioteca",
+    title: "Biblioteca de Poemas",
+    tag: "Actividad de Node.js",
+    description:
+      "Ejercicio de consola en Node.js: menú para registrar, leer, editar y eliminar poemas usando archivos JSON.",
+    stack: ["Node.js", "JavaScript", "JSON"],
+    role: "Práctica de Node.js",
+    year: "2026",
+    repo: null,
+    image: poemasImage,
+    alt: "Pila de libros de poesía sostenida en una mano",
+    featured: false,
+  },
+  {
+    id: "ficha",
+    title: "Ficha 3410945",
+    tag: "Ejercicios",
+    description:
+      "Repositorio con ejercicios de clase: lógica, condicionales, ciclos, arreglos y funciones en JavaScript.",
+    stack: ["JavaScript", "HTML", "Git"],
+    role: "Práctica de fundamentos",
+    year: "2025 - 2026",
+    repo: "https://github.com/Usxg4/ficha-3410945",
+    image: fichaImage,
+    alt: "Código fuente en la pantalla de un portátil",
+    featured: false,
+  },
+];
+
+export const skillGroups = [
+  {
+    title: "Frontend",
+    description: "En práctica",
+    items: ["HTML", "CSS", "JavaScript", "React", "Next.js"],
+  },
+  {
+    title: "Backend",
+    description: "En práctica",
+    items: ["Node.js", "Express"],
+  },
+  {
+    title: "Herramientas",
+    description: "Uso diario",
+    items: ["Git", "GitHub", "VS Code"],
+  },
+];
+
+export const timeline = [
+  {
+    period: "2025 - actualidad",
+    title: "Análisis y Desarrollo de Software",
+    place: "SENA, Medellín",
+    description:
+      "Formación en programación, desarrollo web y bases de datos. Actualmente en tercer trimestre, aprendiendo de cada actividad.",
+  },
+  {
+    period: "2025 - 2026",
+    title: "Prácticas de desarrollo web",
+    place: "Actividades de clase",
+    description:
+      "Ejercicios con HTML, CSS, Flexbox, Grid, JavaScript, React, Next.js y Tailwind CSS.",
+  },
+  {
+    period: "2026",
+    title: "Prácticas de Node.js",
+    place: "Actividades de clase",
+    description:
+      "Ejercicios de JavaScript asíncrono, Express, formularios y manejo de archivos.",
+  },
+];
+
+export const images = {
+  hero: {
+    src: heroImage,
+    alt: "Composición arquitectónica en tonos azules y grises",
+  },
+  about: {
+    src: aboutImage,
+    alt: "Escritorio con portátil y monitor mostrando código",
+  },
+};
