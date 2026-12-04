@@ -2,7 +2,6 @@
 import aboutImage from "./assets/about.jpg";
 import futbolzoneImage from "./assets/project-futbolzone.jpg";
 import poemasImage from "./assets/project-poemas.jpg";
-import fichaImage from "./assets/project-ficha.jpg";
 import inventarioImage from "./assets/project-inventario.jpg";
 import apiUsuariosImage from "./assets/project-api-usuarios.jpg";
 
@@ -65,20 +64,6 @@ export const projects = [
     repo: null,
     image: poemasImage,
     alt: "Pila de libros de poesía sostenida en una mano",
-    featured: false,
-  },
-  {
-    id: "ficha",
-    title: "Ficha 3410945",
-    tag: "Ejercicios",
-    description:
-      "Repositorio con ejercicios de clase: lógica, condicionales, ciclos, arreglos y funciones en JavaScript.",
-    stack: ["JavaScript", "HTML", "Git"],
-    role: "Práctica de fundamentos",
-    year: "2025 - 2026",
-    repo: "https://github.com/Usxg4/ficha-3410945",
-    image: fichaImage,
-    alt: "Código fuente en la pantalla de un portátil",
     featured: false,
   },
   {
