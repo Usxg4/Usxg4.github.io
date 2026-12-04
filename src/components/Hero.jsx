@@ -7,7 +7,7 @@ export default function Hero() {
     <section id="inicio" className="relative">
       <div className="shell grid items-start gap-10 py-12 md:py-16 lg:grid-cols-12 lg:gap-14 lg:py-16 lg:pb-24">
         <Reveal className="lg:col-span-7">
-          <p className="eyebrow">Aprendiz de desarrollo web</p>
+          <p className="eyebrow">Desarrollador de software en formación</p>
           <h1 className="mt-5 text-[2.05rem] leading-[1.06] font-semibold tracking-[-0.035em] sm:text-[3.15rem] lg:text-[3.7rem]">
             Aprendo construyendo <span className="text-accent">para la web.</span>
           </h1>
