@@ -4,6 +4,7 @@ import futbolzoneImage from "./assets/project-futbolzone.jpg";
 import poemasImage from "./assets/project-poemas.jpg";
 import fichaImage from "./assets/project-ficha.jpg";
 import inventarioImage from "./assets/project-inventario.jpg";
+import apiUsuariosImage from "./assets/project-api-usuarios.jpg";
 
 export const profile = {
   name: "Euliser Andrés Urrego Usuga",
@@ -80,6 +81,20 @@ export const projects = [
     alt: "Código fuente en la pantalla de un portátil",
     featured: false,
   },
+  {
+    id: "api-usuarios",
+    title: "API REST de Usuarios",
+    tag: "Backend · Java",
+    description:
+      "Servicio para gestionar usuarios con Spring Boot y PostgreSQL: CRUD, filtro por prioridad y arquitectura por capas. Incluye datos iniciales idempotentes, colección de Postman y página de evidencia.",
+    stack: ["Java", "Spring Boot", "JPA", "PostgreSQL"],
+    role: "Desarrollo backend",
+    year: "2026",
+    repo: "https://github.com/Usxg4/springboot-usuarios-api",
+    image: apiUsuariosImage,
+    alt: "Página de evidencia de la API con el listado de usuarios y los endpoints",
+    featured: false,
+  },
 ];
 
 export const skillGroups = [
@@ -91,7 +106,7 @@ export const skillGroups = [
   {
     title: "Backend",
     description: "En práctica",
-    items: ["Node.js", "Express", "PostgreSQL", "Swagger"],
+    items: ["Java", "Spring Boot", "Node.js", "Express", "PostgreSQL"],
   },
   {
     title: "Herramientas",
@@ -113,7 +128,7 @@ export const timeline = [
     title: "Prácticas de desarrollo web",
     place: "Actividades de clase",
     description:
-      "Ejercicios con HTML, CSS, Flexbox, Grid, JavaScript, React, Next.js y Tailwind CSS.",
+      "Ejercicios con HTML, CSS, Flexbox, Grid, JavaScript, Next.js y Tailwind CSS; backend con Java, Spring Boot y PostgreSQL.",
   },
   {
     period: "2026",
