@@ -3,11 +3,12 @@ import aboutImage from "./assets/about.jpg";
 import futbolzoneImage from "./assets/project-futbolzone.jpg";
 import poemasImage from "./assets/project-poemas.jpg";
 import fichaImage from "./assets/project-ficha.jpg";
+import inventarioImage from "./assets/project-inventario.jpg";
 
 export const profile = {
   name: "Euliser Andrés Urrego Usuga",
   shortName: "Euliser Urrego",
-  role: "Aprendiz de desarrollo web",
+  role: "Desarrollador de software en formación",
   location: "Medellín, Colombia",
   email: "EAUU34629620@soy.sena.edu.co",
   github: "https://github.com/Usxg4",
@@ -24,6 +25,20 @@ export const navigation = [
 
 export const projects = [
   {
+    id: "inventario",
+    title: "Inventario de Productos",
+    tag: "Proyecto full stack",
+    description:
+      "Sistema para gestionar el inventario de una tienda: CRUD completo, paginación, validación de datos, eliminación lógica y una API documentada con Swagger. La interfaz consume la API con Server y Client Components de Next.js.",
+    stack: ["Next.js", "Express", "PostgreSQL"],
+    role: "Desarrollo full stack",
+    year: "2026",
+    repo: "https://github.com/Usxg4/inventario-productos",
+    image: inventarioImage,
+    alt: "Panel de inventario con métricas, resumen de productos y catálogo",
+    featured: true,
+  },
+  {
     id: "futbolzone",
     title: "FutbolZone",
     tag: "Proyecto de clase",
@@ -35,7 +50,7 @@ export const projects = [
     repo: "https://github.com/Usxg4/proyecto-final-FutbolZone",
     image: futbolzoneImage,
     alt: "Estadio de fútbol visto desde la tribuna",
-    featured: true,
+    featured: false,
   },
   {
     id: "biblioteca",
@@ -71,17 +86,17 @@ export const skillGroups = [
   {
     title: "Frontend",
     description: "En práctica",
-    items: ["HTML", "CSS", "JavaScript", "React", "Next.js"],
+    items: ["HTML", "CSS", "JavaScript", "Next.js", "React"],
   },
   {
     title: "Backend",
     description: "En práctica",
-    items: ["Node.js", "Express"],
+    items: ["Node.js", "Express", "PostgreSQL", "Swagger"],
   },
   {
     title: "Herramientas",
     description: "Uso diario",
-    items: ["Git", "GitHub", "VS Code"],
+    items: ["Git", "GitHub", "VS Code", "Postman"],
   },
 ];
 

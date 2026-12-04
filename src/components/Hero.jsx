@@ -12,8 +12,8 @@ export default function Hero() {
             Aprendo construyendo <span className="text-accent">para la web.</span>
           </h1>
           <p className="mt-6 max-w-[54ch] text-base leading-relaxed text-muted sm:text-lg">
-            Estudiante de ADSO en el SENA. Practico HTML, CSS, JavaScript, React, Next.js y
-            Node.js en actividades de clase.
+            Estudiante de ADSO en el SENA. Practico HTML, CSS, JavaScript, React, Next.js,
+            Node.js, Express y PostgreSQL en actividades de clase.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <a href="#proyectos" className="btn btn-primary">

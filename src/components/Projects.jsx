@@ -112,7 +112,7 @@ export default function Projects() {
           <h2 className="text-3xl font-semibold tracking-[-0.03em] md:text-4xl">Proyectos</h2>
           <p className="mt-3 max-w-[58ch] text-[15px] leading-relaxed text-muted md:text-base">
             Actividades de clase donde puse en práctica lo aprendido, desde páginas con HTML y
-            CSS hasta ejercicios con React y Node.js.
+            CSS hasta aplicaciones full stack con Next.js, Express y PostgreSQL.
           </p>
         </Reveal>
 
